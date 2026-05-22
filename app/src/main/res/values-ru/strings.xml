@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Прогноз погоды</string>
+    <string name="app_title">Прогноз погоды</string>
+    <string name="weather_icon">Иконка погоды</string>
+    <string name="temperature_format">Температура: %.1f °C</string>
+    <string name="time_format">Время: %1$s</string>
+    <string name="loading_error">Не удалось загрузить данные о погоде</string>
+
+</resources>

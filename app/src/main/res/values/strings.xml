@@ -1,3 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+
     <string name="app_name">WeatherCoursework</string>
+    <string name="app_title">Weather Forecast</string>
+    <string name="weather_icon">Weather icon</string>
+    <string name="temperature_format">Temperature: %.1f °C</string>
+    <string name="time_format">Time: %1$s</string>
+    <string name="loading_error">Failed to load weather data</string>
+
 </resources>
